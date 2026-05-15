@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Categories • DailyScope News</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body data-page="category">
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="nav-left">
+          <a class="logo" href="home.html" aria-label="DailyScope News Home">
+            <span class="logo-dot" aria-hidden="true"></span>
+            <span>DailyScope</span>
+          </a>
+          <nav class="nav-links" aria-label="Primary">
+            <a class="nav-link" href="home.html">Home</a>
+            <a class="nav-link" href="category.html">Categories</a>
+          </nav>
+        </div>
+
+        <div class="nav-right">
+          <button class="btn btn-danger" id="logoutBtn" type="button">
+            Logout
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div>
+          <h1>Categories</h1>
+          <p>
+            Choose a category to filter articles using simple JavaScript
+            conditions.
+          </p>
+        </div>
+        <div class="hero-meta">
+          <div class="pill-row">
+            <span class="pill">Sports</span>
+            <span class="pill">Technology</span>
+            <span class="pill">Entertainment</span>
+          </div>
+          <div style="display:grid; gap:10px;">
+            <div>
+              <label class="label" for="categorySearch">Search in category</label>
+              <input
+                class="input"
+                id="categorySearch"
+                type="text"
+                placeholder="Filter by title..."
+              />
+            </div>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-ghost" href="home.html">Back to Home</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="category-grid" aria-label="Category selector">
+        <div class="category-tile" data-category="Sports" role="button" tabindex="0">
+          <h3 class="category-name">Sports</h3>
+          <p class="category-note">Scores, highlights, and big moments.</p>
+        </div>
+        <div class="category-tile" data-category="Technology" role="button" tabindex="0">
+          <h3 class="category-name">Technology</h3>
+          <p class="category-note">Updates from the world of innovation.</p>
+        </div>
+        <div class="category-tile" data-category="Entertainment" role="button" tabindex="0">
+          <h3 class="category-name">Entertainment</h3>
+          <p class="category-note">Streaming, movies, and pop culture.</p>
+        </div>
+      </div>
+
+      <h2 class="section-title" id="categoryHeading">Sports News</h2>
+      <section
+        class="news-list"
+        id="categoryNewsList"
+        aria-label="Category news list"
+      >
+        <!-- Cards injected by script.js -->
+      </section>
+
+      <div class="footer">
+        Built with HTML, CSS, and basic JavaScript • DailyScope News
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+

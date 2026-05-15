@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Article • DailyScope News</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body data-page="article">
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="nav-left">
+          <a class="logo" href="home.html" aria-label="DailyScope News Home">
+            <span class="logo-dot" aria-hidden="true"></span>
+            <span>DailyScope</span>
+          </a>
+          <nav class="nav-links" aria-label="Primary">
+            <a class="nav-link" href="home.html">Home</a>
+            <a class="nav-link" href="category.html">Categories</a>
+          </nav>
+        </div>
+
+        <div class="nav-right">
+          <button class="btn btn-danger" id="logoutBtn" type="button">
+            Logout
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <div id="articleMsg"></div>
+
+      <article class="article card">
+        <div class="article-meta" id="articleMeta">Loading...</div>
+        <h1 id="articleTitle">Loading article...</h1>
+
+        <div class="article-image">
+          <img
+            id="articleImage"
+            src=""
+            alt="Article image"
+          />
+        </div>
+
+        <div class="article-content" id="articleContent">
+          <!-- Full content injected by script.js -->
+        </div>
+
+        <div class="article-actions">
+          <a class="btn btn-ghost" href="home.html">Back to Home</a>
+          <a class="btn btn-primary" href="category.html">Browse Categories</a>
+        </div>
+      </article>
+
+      <div class="footer">
+        Built with HTML, CSS, and basic JavaScript • DailyScope News
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+

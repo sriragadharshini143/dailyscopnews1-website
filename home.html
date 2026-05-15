@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home • DailyScope News</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body data-page="home">
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="nav-left">
+          <a class="logo" href="home.html" aria-label="DailyScope News Home">
+            <span class="logo-dot" aria-hidden="true"></span>
+            <span>DailyScope</span>
+          </a>
+          <nav class="nav-links" aria-label="Primary">
+            <a class="nav-link" href="home.html">Home</a>
+            <a class="nav-link" href="category.html">Categories</a>
+          </nav>
+        </div>
+
+        <div class="nav-right">
+          <button class="btn btn-danger" id="logoutBtn" type="button">
+            Logout
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div>
+          <h1 id="featuredTitle">Featured News</h1>
+          <p id="featuredDesc">
+            Today’s highlighted story will appear here. Click any article below
+            to read the full details.
+          </p>
+        </div>
+        <div class="hero-meta">
+          <div class="pill-row">
+            <span class="pill">Clean UI</span>
+            <span class="pill">Dummy News</span>
+            <span class="pill">LocalStorage Login</span>
+          </div>
+          <div style="display:grid; gap:10px;">
+            <div>
+              <label class="label" for="homeSearch">Search news</label>
+              <input
+                class="input"
+                id="homeSearch"
+                type="text"
+                placeholder="Type to filter by title or category..."
+              />
+            </div>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="category.html">Browse Categories</a>
+            <a class="btn btn-ghost" href="#latest">Scroll to Latest</a>
+          </div>
+        </div>
+      </section>
+
+      <h2 class="section-title" id="latest">Latest Headlines</h2>
+      <section class="news-list" id="newsList" aria-label="News list">
+        <!-- Cards injected by script.js -->
+      </section>
+
+      <div class="footer">
+        Built with HTML, CSS, and basic JavaScript • DailyScope News
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+

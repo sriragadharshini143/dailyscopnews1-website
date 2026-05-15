@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login • DailyScope News</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body data-page="login">
+    <div class="auth-wrap">
+      <div class="auth-card card">
+        <div class="brand">
+          <div class="brand-badge" aria-hidden="true"></div>
+          <div class="brand-title">DailyScope News</div>
+        </div>
+
+        <h1 class="auth-title">Welcome back</h1>
+        <p class="auth-subtitle">Login to continue to your news feed.</p>
+
+        <div id="loginMsg"></div>
+
+        <form id="loginForm" class="form-grid" autocomplete="on">
+          <div>
+            <label class="label" for="loginEmail">Email</label>
+            <input
+              class="input"
+              id="loginEmail"
+              type="email"
+              placeholder="you@example.com"
+              required
+            />
+          </div>
+
+          <div>
+            <label class="label" for="loginPassword">Password</label>
+            <input
+              class="input"
+              id="loginPassword"
+              type="password"
+              placeholder="••••••••"
+              required
+            />
+          </div>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Login</button>
+            <span class="hint"
+              >New here?
+              <a class="link" href="signup.html">Create an account</a></span
+            >
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
